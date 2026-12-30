@@ -4,7 +4,7 @@
     disko.nixosModules.disko
     ../../modules/server.nix
     ../../modules/hetzner-cloud.nix
-    ../../modules/hetzner-disk.nix
+    ../../modules/disk.nix
     ../../modules/services/webserver.nix
     ../../modules/services/collabora.nix
   ];
